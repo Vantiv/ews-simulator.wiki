@@ -1,7 +1,7 @@
 # Detokenize
 
-## Requirement(s)
-1. Token value in the request is required.
+## Mandatory request parameter(s)
+1. Token
 
 ## Available customization(s)
 1. PAN is generated from the Token value by keeping the last four digits same and reversing the rest of the digits.
