@@ -1,4 +1,3 @@
-# BatchDetokenize
 
 ## Mandatory request parameter(s)
 1. Token
