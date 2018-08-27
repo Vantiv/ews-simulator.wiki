@@ -8,6 +8,8 @@
 2. If CVV2Requested is true, CVV value is derived from the last three digits of the token.
 3. If ExpirationDateRequested is true, its value is constant '2308'
 
+## Example
+
 | Request        | Response                                       |
 |----------------|------------------------------------------------|
 | Token: 6543217890, CVV2Requested:true, ExpirationDateRequested: true | PAN: 1234567890, CardSecurityCode: 890, ExpirationDate: 2308 |
