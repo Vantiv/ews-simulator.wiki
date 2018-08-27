@@ -1,4 +1,3 @@
-# BatchTokenize
 
 ## Mandatory request parameter(s)
 1. PrimaryAccountNumber
