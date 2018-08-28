@@ -1,6 +1,9 @@
 
 ## Mandatory request parameter(s)
-1. AccountNumber 
+1. RollupId
+2. AccountNumber 
+3. AccountType
+4. RoutingNumber
 
 ## Available customization(s)
 1. Same as [Tokenize](https://github.com/Vantiv/ews-simulator/wiki/Tokenize) treating account number as PAN.
