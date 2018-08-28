@@ -4,11 +4,18 @@
 
 ## Available customization(s)
 1. Same as [Detokenize](https://github.com/Vantiv/ews-simulator/wiki/Detokenize) for every transaction in the batch.
-2. Default Account Number is generated if the length of token is less than 13.
+2. Default Account Number is generated if the token is invalid.
 
 ## Example
 
 Same as [Detokenize](https://github.com/Vantiv/ews-simulator/wiki/Detokenize) for every transaction in the batch.
+
+_The token value passed in the request will respond as follows,_
+
+| Request                              | Response                                                |
+|--------------------------------------|---------------------------------------------------------|
+| token: 1234 _(Invalid Token)_        | PAN: 3000100011118566                                   |
+| token: 1234567890123 _(Valid Token)_ | PAN: 9876543210123  _(last 4 digits of Token reversed)_ |
 
 ## Sample Request
 ```
