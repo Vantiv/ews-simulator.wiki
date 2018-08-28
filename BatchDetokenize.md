@@ -4,7 +4,7 @@
 
 ## Available customization(s)
 1. Same as [Detokenize](https://github.com/Vantiv/ews-simulator/wiki/Detokenize) for every transaction in the batch.
-2. Default Account Number is generated if the token value has a length less than 13.
+2. Default Account Number is generated if the length of token is less than 13.
 
 ## Example
 
