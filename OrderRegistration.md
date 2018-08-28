@@ -7,10 +7,11 @@
 1. OrderLVT is a random value starting with 3
 
 ## Example
+ Any valid request will respond with an OrderLVT that starts with the digit 3.
 
 | Response                     |
 |------------------------------|
-| OrderLVT: 312345678901234567 |
+| _OrderLVT_: 312345678901234567 |
 
 ## Sample Request
 ```
