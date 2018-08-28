@@ -31,8 +31,6 @@
             <urn:RollupId>123456</urn:RollupId>
          </urn:Merchant>
          <urn:PrimaryAccountNumber>12021654231102</urn:PrimaryAccountNumber>
-         <urn:WalletType>ANDROID</urn:WalletType>
-         <urn:Cryptogram>943411208039</urn:Cryptogram>
       </urn:RegistrationRequest>
    </soapenv:Body>
 </soapenv:Envelope>
