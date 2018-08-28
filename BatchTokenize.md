@@ -14,6 +14,7 @@ Each card in the batch will have different error responses based on the last thr
 | Request           | Response                                         |
 |-------------------|--------------------------------------------------|
 | PAN: 1234567890123| Token: 9876543210123, TokenNewlyGenerated: false |
+| PAN: 123456000    | Token: 543216000, TokenNewlyGenerated: true      |
 | PAN: 1234567890004| Error: Invalid Request (ID:4)                    |
 
 _Tokens will not be generated for cards after encountering the first error. For instance if there are 500 cards in a batch and an error is encountered on 420th card, there will be only 420 tokens generated (the last one being the error token)._
