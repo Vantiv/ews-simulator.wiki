@@ -45,3 +45,19 @@
    </soapenv:Body>
 </soapenv:Envelope>
 ```
+
+### Sample response
+```
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
+   <SOAP-ENV:Header/>
+   <SOAP-ENV:Body>
+      <ns2:ECheckDetokenizeResponse merchant-ref-id="?" xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:echeck" xmlns:ns5="urn:com:vantiv:types:encryption:cards:v1">
+         <ns2:Account>
+            <ns4:AccountType>CHECKING</ns4:AccountType>
+            <ns4:AccountNumber>9876543210120</ns4:AccountNumber>
+            <ns4:RoutingNumber>987654</ns4:RoutingNumber>
+         </ns2:Account>
+      </ns2:ECheckDetokenizeResponse>
+   </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
+```
