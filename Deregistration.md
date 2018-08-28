@@ -28,21 +28,20 @@
 <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:urn="urn:com:vantiv:types:encryption:transactions:v1">
    <soapenv:Header>
       <wsse:Security xmlns:wsse="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd">
-         <wsse:UsernameToken wsu:Id=" ">
-            <wsse:Username>abc</wsse:Username>
-            <wsse:Password Type="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-username-token-profile-1.0#PasswordText"> </wsse:Password>
+         <wsse:UsernameToken wsu:Id="asdsd">
+            <wsse:Username>username</wsse:Username>
+            <wsse:Password Type="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-username-token-profile-1.0#PasswordText">passwordCheck</wsse:Password>
          </wsse:UsernameToken>
       </wsse:Security>
    </soapenv:Header>
-
    <soapenv:Body>
-      <urn:DeregistrationRequest merchant-ref-id="63">
+      <urn:OrderDeregistrationRequest merchant-ref-id="123">
          <urn:Merchant>
             <urn:RollupId>1123</urn:RollupId>
          </urn:Merchant>
-         <urn:RegId>123456789</urn:RegId>
-         <urn:CardSecurityCodeRequested>true</urn:CardSecurityCodeRequested>
-      </urn:DeregistrationRequest>
+         <urn:OrderLVT>325451234567891234</urn:OrderLVT>
+         <urn:Token>6543217890</urn:Token>
+      </urn:OrderDeregistrationRequest>
    </soapenv:Body>
 </soapenv:Envelope>
 
