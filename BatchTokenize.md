@@ -1,8 +1,7 @@
 
 ## Mandatory request parameter(s)
 1. PrimaryAccountNumber
-2. RollUpId
-3. Cards
+2. RollupId
 
 ## Available customization(s)
 1. Same as [Tokenize](https://github.com/Vantiv/ews-simulator/wiki/Tokenize) for every transaction in the batch.
