@@ -11,8 +11,8 @@
 
 | Request        | Response                                       |
 |----------------|------------------------------------------------|
-| PAN: 123457890 | RegId: 0987123456, Token: 6543217890 TokenNewlyGenerated: false |
-| PAN: 123456000 | Token: 000612345, Token: 543216000 TokenNewlyGenerated: true   |
+| PAN: 1234567890 | RegId: 1234560987, Token: 6543217890 TokenNewlyGenerated: false |
+| PAN: 123456000 | RegId: 123450006, Token: 543216000 TokenNewlyGenerated: true   |
 
 ## Sample Request
 ```
