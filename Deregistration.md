@@ -23,7 +23,7 @@
 
 ## Sample Request
 ```
-1. WalletType: null
+WalletType: ANDROID:
 
 <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:urn="urn:com:vantiv:types:encryption:transactions:v1">
    <soapenv:Header>
@@ -36,24 +36,11 @@
    </soapenv:Header>
 
    <soapenv:Body>
-      <urn:DeregistrationRequest merchant-ref-id="?">
-         <!--Optional:-->
+      <urn:DeregistrationRequest merchant-ref-id="63">
          <urn:Merchant>
-            <!--Optional:-->
             <urn:RollupId>1123</urn:RollupId>
          </urn:Merchant>
-         <!--Optional:-->
-         <urn:BillingFields>
-            <!--Optional:-->
-            <urn:MerchantId>?</urn:MerchantId>
-            <!--Optional:-->
-            <urn:Source>?</urn:Source>
-            <!--Optional:-->
-            <urn:Intent>?</urn:Intent>
-         </urn:BillingFields>
-         <!--Optional:-->
-         <urn:RegId>123456780</urn:RegId>
-         <!--Optional:-->
+         <urn:RegId>123456789</urn:RegId>
          <urn:CardSecurityCodeRequested>true</urn:CardSecurityCodeRequested>
       </urn:DeregistrationRequest>
    </soapenv:Body>
