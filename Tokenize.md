@@ -16,36 +16,36 @@
 ```
 <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:urn="urn:com:vantiv:types:encryption:transactions:v1">
    <soapenv:Header>
-	   <wsse:Security xmlns:wsse="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd">
-		<wsse:UsernameToken wsu:Id="234">
-			<wsse:Username>dummyUserName</wsse:Username>
-			  <wsse:Password Type="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-username-token-profile-1.0#PasswordText">dummyPassword</wsse:Password>
-		 </wsse:UsernameToken>
-	   </wsse:Security>
+      <wsse:Security xmlns:wsse="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd">
+         <wsse:UsernameToken wsu:Id="asdsd">
+            <wsse:Username>userCheck</wsse:Username>
+            <wsse:Password>passwordCheck</wsse:Password>
+         </wsse:UsernameToken>
+      </wsse:Security>
    </soapenv:Header>
    <soapenv:Body>
-	  <urn:TokenizeRequest>
-		 <!--Optional:-->
-		 <urn:Merchant>
-			<!--Optional:-->
-			<urn:RollupId>123456</urn:RollupId>
-		 </urn:Merchant>
-		 <!--Optional:-->
-		 <urn:BillingFields>
-			<!--Optional:-->
-			<urn:MerchantId>?</urn:MerchantId>
-			<!--Optional:-->
-			<urn:Source>?</urn:Source>
-			<!--Optional:-->
-			<urn:Intent>?</urn:Intent>
-		 </urn:BillingFields>
-		 <!--Optional:-->
-		 <urn:PrimaryAccountNumber>12021654231000</urn:PrimaryAccountNumber>
-		 <!--Optional:-->
-		 <urn:CardSecurityCode>?</urn:CardSecurityCode>
-		 <!--Optional:-->
-		 <urn:ExpirationDate>?</urn:ExpirationDate>
-	  </urn:TokenizeRequest>
+      <urn:TokenizeRequest>
+         <urn:Merchant>
+            <urn:RollupId>1123</urn:RollupId>
+         </urn:Merchant>
+         <urn:PrimaryAccountNumber>7777888899991111</urn:PrimaryAccountNumber>
+         <urn:CardSecurityCode>997</urn:CardSecurityCode>
+         <urn:ExpirationDate>0123</urn:ExpirationDate>
+      </urn:TokenizeRequest>
    </soapenv:Body>
 </soapenv:Envelope>
+```
+
+## Sample Request
+```
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
+   <SOAP-ENV:Header/>
+   <SOAP-ENV:Body>
+      <ns2:TokenizeResponse xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns5="urn:com:vantiv:types:encryption:echeck">
+         <ns2:RequestId>ba1a406e-9637-470a-bf3b-49b793b0c00c</ns2:RequestId>
+         <ns2:Token>9999888877770000</ns2:Token>
+         <ns2:TokenNewlyGenerated>true</ns2:TokenNewlyGenerated>
+      </ns2:TokenizeResponse>
+   </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
 ```
