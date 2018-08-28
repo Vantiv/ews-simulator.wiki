@@ -36,7 +36,7 @@
 </soapenv:Envelope>
 ```
 
-## Sample Request
+## Sample Response
 ```
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
    <SOAP-ENV:Header/>
