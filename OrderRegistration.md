@@ -35,3 +35,16 @@
    </soapenv:Body>
 </soapenv:Envelope>
 ```
+
+## Sample Response
+```
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
+   <SOAP-ENV:Header/>
+   <SOAP-ENV:Body>
+      <ns2:OrderRegistrationResponse merchant-ref-id="" xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns5="urn:com:vantiv:types:encryption:echeck">
+         <ns2:RequestId>a83cd129-d340-4249-89c6-e771c0e62424</ns2:RequestId>
+         <ns2:OrderLVT>304478184590161001</ns2:OrderLVT>
+      </ns2:OrderRegistrationResponse>
+   </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
+```
