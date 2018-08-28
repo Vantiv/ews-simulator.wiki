@@ -22,7 +22,7 @@ _Tokens will not be generated for cards after encountering the first error. For 
 
 ## Sample Request
 
-### Request without card errors
+### Request without card error
 Based on the number of cards in the batch, tokens will be generated in the _BatchTokenResponse_.
 
 ```
@@ -51,7 +51,26 @@ Based on the number of cards in the batch, tokens will be generated in the _Batc
 </soapenv:Envelope>
 ```
 
-### Request with card errors
+### Response without card error
+```
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
+   <SOAP-ENV:Header/>
+   <SOAP-ENV:Body>
+      <ns2:BatchTokenizeResponse merchant-ref-id="334" xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns5="urn:com:vantiv:types:encryption:echeck">
+         <ns2:Token>
+            <ns4:TokenValue>9876543210123</ns4:TokenValue>
+            <ns4:TokenNewlyGenerated>false</ns4:TokenNewlyGenerated>
+         </ns2:Token>
+         <ns2:Token>
+            <ns4:TokenValue>9876543210223</ns4:TokenValue>
+            <ns4:TokenNewlyGenerated>false</ns4:TokenNewlyGenerated>
+         </ns2:Token>
+      </ns2:BatchTokenizeResponse>
+   </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
+```
+
+### Request with card error
 Though there are three cards in the following request, it will respond with only two tokens, one of which being the error token.
 
 ```
@@ -81,4 +100,26 @@ Though there are three cards in the following request, it will respond with only
       </urn:BatchTokenizeRequest>
    </soapenv:Body>
 </soapenv:Envelope>
+```
+
+### Response with card error
+```
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
+   <SOAP-ENV:Header/>
+   <SOAP-ENV:Body>
+      <ns2:BatchTokenizeResponse merchant-ref-id="334" xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns5="urn:com:vantiv:types:encryption:echeck">
+         <ns2:Token>
+            <ns4:TokenValue>9876543210123</ns4:TokenValue>
+            <ns4:TokenNewlyGenerated>false</ns4:TokenNewlyGenerated>
+         </ns2:Token>
+         <ns2:Token>
+            <ns3:Error>
+               <ns3:message>Invalid request (syntax error).</ns3:message>
+               <ns3:code>INVALID_REQUEST</ns3:code>
+               <ns3:id>4</ns3:id>
+            </ns3:Error>
+         </ns2:Token>
+      </ns2:BatchTokenizeResponse>
+   </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
 ```
