@@ -34,24 +34,11 @@
       </wsse:Security>
    </soapenv:Header>
    <soapenv:Body>
-      <urn:OrderDeregistrationRequest merchant-ref-id="?">
-         <!--Optional:-->
+      <urn:OrderDeregistrationRequest merchant-ref-id="123">
          <urn:Merchant>
-            <!--Optional:-->
             <urn:RollupId>1123</urn:RollupId>
          </urn:Merchant>
-         <!--Optional:-->
-         <urn:BillingFields>
-            <!--Optional:-->
-            <urn:MerchantId>?</urn:MerchantId>
-            <!--Optional:-->
-            <urn:Source>?</urn:Source>
-            <!--Optional:-->
-            <urn:Intent>?</urn:Intent>
-         </urn:BillingFields>
-         <!--Optional:-->
          <urn:OrderLVT>325451234567891234</urn:OrderLVT>
-         <!--Optional:-->
          <urn:Token>6543217890</urn:Token>
       </urn:OrderDeregistrationRequest>
    </soapenv:Body>
