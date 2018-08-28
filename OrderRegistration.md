@@ -1,6 +1,7 @@
 
 ## Mandatory request parameter(s)
-None.
+1. RollupId
+2. CardSecurityCode
 
 ## Available customization(s)
 1. OrderLVT is a random value starting with 3
