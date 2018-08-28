@@ -23,8 +23,6 @@
 
 ## Sample Request
 ```
-WalletType: ANDROID:
-
 <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:urn="urn:com:vantiv:types:encryption:transactions:v1">
    <soapenv:Header>
       <wsse:Security xmlns:wsse="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd">
@@ -46,4 +44,23 @@ WalletType: ANDROID:
    </soapenv:Body>
 </soapenv:Envelope>
 
+```
+
+## Sample Response
+```
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
+   <SOAP-ENV:Header/>
+   <SOAP-ENV:Body>
+      <ns2:DeregistrationResponse xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns5="urn:com:vantiv:types:encryption:echeck">
+         <ns2:RequestId>0b82401b-af71-4f48-a297-af22b9e577ff</ns2:RequestId>
+         <ns2:Token>543219876</ns2:Token>
+         <ns2:PrimaryAccountNumber>123459876</ns2:PrimaryAccountNumber>
+         <ns2:CardSecurityCode>876</ns2:CardSecurityCode>
+         <ns2:ExpirationDate>2308</ns2:ExpirationDate>
+         <ns2:WalletType>ANDROID</ns2:WalletType>
+         <ns2:ElectronicCommerceIndicator>01</ns2:ElectronicCommerceIndicator>
+         <ns2:Cryptogram>2wABBJQ1AgAAAAAgJDUCAAAAAAA=</ns2:Cryptogram>
+      </ns2:DeregistrationResponse>
+   </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
 ```
