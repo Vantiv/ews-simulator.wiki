@@ -21,6 +21,37 @@ Each card in the batch will have different error responses based on the last thr
 _Tokens will not be generated for cards after encountering the first error. For instance if there are 500 cards in a batch and an error is encountered on 420th card, there will be only 420 tokens generated (the last one being the error token)._
 
 ## Sample Request
+
+### Request without card errors
+Based on the number of cards in the batch, tokens will be generated in the _BatchTokenResponse_.
+
+```
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:urn="urn:com:vantiv:types:encryption:transactions:v1" xmlns:urn1="urn:com:vantiv:types:encryption:common" xmlns:urn2="urn:com:vantiv:types:encryption:cards:v1">
+   <soapenv:Header>
+         <wsse:Security xmlns:wsse="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd">
+         <wsse:UsernameToken wsu:Id="asdsd">
+            <wsse:Username>Kartik</wsse:Username>
+            <wsse:Password>passwordCheck</wsse:Password>
+         </wsse:UsernameToken>
+      </wsse:Security>
+   </soapenv:Header>
+   <soapenv:Body>
+      <urn:BatchTokenizeRequest merchant-ref-id="334">
+         <urn:Merchant>
+            <urn:RollupId>123</urn:RollupId>
+         </urn:Merchant>
+         <urn:Card>
+            <urn2:PrimaryAccountNumber>1234567890123</urn2:PrimaryAccountNumber>
+         </urn:Card>
+         <urn:Card>
+            <urn2:PrimaryAccountNumber>1234567890223</urn2:PrimaryAccountNumber>
+         </urn:Card>
+      </urn:BatchTokenizeRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+```
+
+### Request with card errors
 Though there are three cards in the following request, it will respond with only two tokens, one of which being the error token.
 
 ```
