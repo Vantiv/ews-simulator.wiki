@@ -37,3 +37,18 @@ Same as [Tokenize](https://github.com/Vantiv/ews-simulator/wiki/Tokenize) treati
    </soapenv:Body>
 </soapenv:Envelope>
 ```
+
+## Sample Response
+```
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
+   <SOAP-ENV:Header/>
+   <SOAP-ENV:Body>
+      <ns2:ECheckTokenizeResponse merchant-ref-id="1234" xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:echeck" xmlns:ns5="urn:com:vantiv:types:encryption:cards:v1">
+         <ns2:Token>
+            <ns4:tokenValue>3214000</ns4:tokenValue>
+            <ns4:tokenNewlyGenerated>true</ns4:tokenNewlyGenerated>
+         </ns2:Token>
+      </ns2:ECheckTokenizeResponse>
+   </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
+```
