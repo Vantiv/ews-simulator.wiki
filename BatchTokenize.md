@@ -20,7 +20,7 @@ Each card in the batch will have different error responses based on the last thr
 
 _Tokens will not be generated for cards after encountering the first error. For instance if there are 500 cards in a batch and an error is encountered on 420th card, there will be only 420 tokens generated (the last one being the error token)._
 
-## Sample Request
+## Sample Requests and Responses
 
 ### Request without card error
 Based on the number of cards in the batch, tokens will be generated in the _BatchTokenResponse_.
