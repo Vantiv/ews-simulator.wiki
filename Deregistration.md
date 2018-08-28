@@ -21,8 +21,7 @@
 
 | Request        | Response                                       |
 |----------------|------------------------------------------------|
-| RegId: 123456789,             RollupId: 123, 
-CardSecurityCodeRequested: true| PAN: 123459876 ,Token: 543219876, CardSecurityCode: 876, ExpirationDate: 2308, WalletType: ANDROID, ECI: 01 |
+| RegId: 123456789, RollupId: 123, CardSecurityCodeRequested: true| PAN: 123459876 ,Token: 543219876, CardSecurityCode: 876, ExpirationDate: 2308, WalletType: ANDROID, ECI: 01 |
 
 ## Sample Request
 ```
