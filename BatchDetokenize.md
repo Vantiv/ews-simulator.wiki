@@ -16,7 +16,7 @@ _The token value passed in the request will respond as follows,_
 | Request                              | Response                                                |
 |--------------------------------------|---------------------------------------------------------|
 | token: 1234 _(Invalid Token)_        | PAN: 3000100011118566                                   |
-| token: 1234567890123 _(Valid Token)_ | PAN: 9876543210123  _(last 4 digits of Token reversed)_ |
+| token: 1234567890123 _(Valid Token)_ | PAN: 9876543210123 _(All digits except last 4 reversed)_|
 
 ## Sample Request
 ```
