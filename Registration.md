@@ -16,5 +16,39 @@
 
 ## Sample Request
 ```
-Insert sample request
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:urn="urn:com:vantiv:types:encryption:transactions:v1">
+   <soapenv:Header>
+      <wsse:Security xmlns:wsse="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd">
+         <wsse:UsernameToken wsu:Id="asdsd">
+            <wsse:Username>userCheck</wsse:Username>
+            <wsse:Password>passwordCheck</wsse:Password>
+         </wsse:UsernameToken>
+      </wsse:Security>
+   </soapenv:Header>
+   <soapenv:Body>
+      <urn:RegistrationRequest merchant-ref-id="0031234">
+         <urn:Merchant>
+            <urn:RollupId>123456</urn:RollupId>
+         </urn:Merchant>
+         <urn:PrimaryAccountNumber>12021654231102</urn:PrimaryAccountNumber>
+         <urn:WalletType>ANDROID</urn:WalletType>
+         <urn:Cryptogram>943411208039</urn:Cryptogram>
+      </urn:RegistrationRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+```
+
+## Sample Request
+```
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
+   <SOAP-ENV:Header/>
+   <SOAP-ENV:Body>
+      <ns2:RegistrationResponse merchant-ref-id="0031234" xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns5="urn:com:vantiv:types:encryption:echeck">
+         <ns2:RequestId>36dace3a-d265-4a9b-9c4b-b22c80421b2a</ns2:RequestId>
+         <ns2:Token>32456120211102</ns2:Token>
+         <ns2:RegId>12021654232011</ns2:RegId>
+         <ns2:TokenNewlyGenerated>false</ns2:TokenNewlyGenerated>
+      </ns2:RegistrationResponse>
+   </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
 ```
