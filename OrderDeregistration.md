@@ -2,6 +2,7 @@
 ## Mandatory request parameter(s)
 1. OrderLVT
 2. Token
+3. RollupId
 
 ## Available customization(s)
 1. If OrderLVT starts with 3 and has the third digit among [6,7,8,9], then an error response will be generated. In other cases, response will have a CVV as the last three digits of the token value.
@@ -19,8 +20,8 @@
 
 | Request        | Response                                       |
 |----------------|------------------------------------------------|
-| OrderLVT: 312345678912345678, Token: 6543217890 | PAN: 3000100011118566, CVV: 890 |
-| OrderLVT: 326451234567891234, Token: 6543217890 | PAN: 3000100011118566, GENERIC CHECKOUT_ID ERROR, ID: 9999 |
+| RollupId: 123, OrderLVT: 312345678912345678, Token: 6543217890 | PAN: 3000100011118566, CVV: 890 |
+| RollupId: 123, OrderLVT: 326451234567891234, Token: 6543217890 | PAN: 3000100011118566, GENERIC CHECKOUT_ID ERROR, ID: 9999 |
 
 ## Sample Request
 ```
