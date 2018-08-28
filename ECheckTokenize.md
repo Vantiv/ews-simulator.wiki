@@ -11,5 +11,26 @@ Same as [Tokenize](https://github.com/Vantiv/ews-simulator/wiki/Tokenize) treati
 
 ## Sample Request
 ```
-Insert sample request
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:urn="urn:com:vantiv:types:encryption:transactions:v1" xmlns:urn1="urn:com:vantiv:types:encryption:common" xmlns:urn2="urn:com:vantiv:types:encryption:echeck">
+   <soapenv:Header>
+      <wsse:Security xmlns:wsse="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd">
+         <wsse:UsernameToken wsu:Id="asdsd">
+            <wsse:Username>userCheck</wsse:Username>
+            <wsse:Password>passwordCheck</wsse:Password>
+         </wsse:UsernameToken>
+      </wsse:Security>
+   </soapenv:Header>
+   <soapenv:Body>
+      <urn:ECheckTokenizeRequest merchant-ref-id="1234">
+         <urn:Merchant>
+            <urn:RollupId>123</urn:RollupId>
+         </urn:Merchant>
+         <urn:Account>
+            <urn2:AccountType>CHECKING</urn2:AccountType>
+            <urn2:AccountNumber>1234000</urn2:AccountNumber>
+            <urn2:RoutingNumber>123456789</urn2:RoutingNumber>
+         </urn:Account>
+      </urn:ECheckTokenizeRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
 ```
