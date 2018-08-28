@@ -4,6 +4,7 @@
 
 ## Available customization(s)
 1. Same as [Detokenize](https://github.com/Vantiv/ews-simulator/wiki/Detokenize) for every transaction in the batch.
+2. Default Account Number is generated if the token value has a length less than 13.
 
 ## Example
 
@@ -11,5 +12,27 @@ Same as [Detokenize](https://github.com/Vantiv/ews-simulator/wiki/Detokenize) fo
 
 ## Sample Request
 ```
-Insert sample request
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:urn="urn:com:vantiv:types:encryption:transactions:v1" xmlns:urn1="urn:com:vantiv:types:encryption:common" xmlns:urn2="urn:com:vantiv:types:encryption:cards:v1">
+   <soapenv:Header>
+      <wsse:Security xmlns:wsse="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd">
+         <wsse:UsernameToken wsu:Id="asdsd">
+            <wsse:Username>userCheck</wsse:Username>
+            <wsse:Password>passwordCheck</wsse:Password>
+         </wsse:UsernameToken>
+      </wsse:Security>
+   </soapenv:Header>
+   <soapenv:Body>
+      <urn:BatchDetokenizeRequest merchant-ref-id="123">
+         <urn:Merchant>
+            <urn:RollupId>123</urn:RollupId>
+         </urn:Merchant>
+         <urn:Token>
+            <urn2:TokenValue>1234</urn2:TokenValue>
+         </urn:Token>
+         <urn:Token>
+            <urn2:TokenValue>1234567890123</urn2:TokenValue>
+         </urn:Token>
+      </urn:BatchDetokenizeRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
 ```
