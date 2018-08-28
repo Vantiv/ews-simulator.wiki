@@ -44,3 +44,20 @@ _The token value passed in the request will respond as follows,_
    </soapenv:Body>
 </soapenv:Envelope>
 ```
+
+## Sample Response
+```
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
+   <SOAP-ENV:Header/>
+   <SOAP-ENV:Body>
+      <ns2:BatchDetokenizeResponse merchant-ref-id="123" xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns5="urn:com:vantiv:types:encryption:echeck">
+         <ns2:Card>
+            <ns4:PrimaryAccountNumber>3000100011118566</ns4:PrimaryAccountNumber>
+         </ns2:Card>
+         <ns2:Card>
+            <ns4:PrimaryAccountNumber>9876543210123</ns4:PrimaryAccountNumber>
+         </ns2:Card>
+      </ns2:BatchDetokenizeResponse>
+   </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
+```
