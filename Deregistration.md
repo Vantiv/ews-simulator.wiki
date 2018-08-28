@@ -23,5 +23,40 @@
 
 ## Sample Request
 ```
-Insert sample request
+1. WalletType: null
+
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:urn="urn:com:vantiv:types:encryption:transactions:v1">
+   <soapenv:Header>
+      <wsse:Security xmlns:wsse="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd">
+         <wsse:UsernameToken wsu:Id=" ">
+            <wsse:Username>abc</wsse:Username>
+            <wsse:Password Type="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-username-token-profile-1.0#PasswordText"> </wsse:Password>
+         </wsse:UsernameToken>
+      </wsse:Security>
+   </soapenv:Header>
+
+   <soapenv:Body>
+      <urn:DeregistrationRequest merchant-ref-id="?">
+         <!--Optional:-->
+         <urn:Merchant>
+            <!--Optional:-->
+            <urn:RollupId>1123</urn:RollupId>
+         </urn:Merchant>
+         <!--Optional:-->
+         <urn:BillingFields>
+            <!--Optional:-->
+            <urn:MerchantId>?</urn:MerchantId>
+            <!--Optional:-->
+            <urn:Source>?</urn:Source>
+            <!--Optional:-->
+            <urn:Intent>?</urn:Intent>
+         </urn:BillingFields>
+         <!--Optional:-->
+         <urn:RegId>123456780</urn:RegId>
+         <!--Optional:-->
+         <urn:CardSecurityCodeRequested>true</urn:CardSecurityCodeRequested>
+      </urn:DeregistrationRequest>
+   </soapenv:Body>
+</soapenv:Envelope>
+
 ```
