@@ -1,6 +1,9 @@
 
 ## Mandatory request parameter(s)
 1. Token
+2. RollupId
+3. CVV2Requested
+4. ExpirationDateRequested
 
 ## Available customization(s)
 1. PAN is generated from the Token value by keeping the last four digits same and reversing the rest of the digits.
@@ -11,7 +14,7 @@
 
 | Request        | Response                                       |
 |----------------|------------------------------------------------|
-| Token: 6543217890, CVV2Requested:true, ExpirationDateRequested: true | PAN: 1234567890, CardSecurityCode: 890, ExpirationDate: 2308 |
+| RollupId: 123, Token: 3000100011118566, CVV2Requested:true, ExpirationDateRequested: true | PAN: 1234567890, CardSecurityCode: 566, ExpirationDate: 2308 |
 
 ## Sample Request
 ```
