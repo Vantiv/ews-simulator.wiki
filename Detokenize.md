@@ -14,7 +14,7 @@
 
 | Request        | Response                                       |
 |----------------|------------------------------------------------|
-| RollupId: 123, Token: 3000100011118566, CVV2Requested:true, ExpirationDateRequested: true | PAN: 1234567890, CardSecurityCode: 566, ExpirationDate: 2308 |
+| RollupId: 123, Token: 3000100011118566, CVV2Requested:true, ExpirationDateRequested: true | PAN: 1111000100038566, CardSecurityCode: 566, ExpirationDate: 2308 |
 
 ## Sample Request
 ```
