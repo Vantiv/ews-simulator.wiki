@@ -35,12 +35,20 @@
          <urn:Merchant>
             <urn:RollupId>123456</urn:RollupId>
          </urn:Merchant>
-         <urn:VoltageCryptogram>
+         <urn:VerifoneCryptogram>
             <urn1:EncryptedCard>
                <urn3:PrimaryAccountNumber>7777888899990000</urn3:PrimaryAccountNumber>
-               <urn3:SecurityCode>997</urn3:SecurityCode>
+               <urn3:ExpirationDate>0124</urn3:ExpirationDate>
             </urn1:EncryptedCard>
-         </urn:VoltageCryptogram>
+            <urn1:MerchantKeyType>UNIQUE</urn1:MerchantKeyType>
+            <urn1:Terminal>
+               <urn1:RegisterId>12345</urn1:RegisterId>
+               <urn1:LaneId>12345</urn1:LaneId>
+               <urn1:ChainCode>12345</urn1:ChainCode>
+               <urn1:MerchantId>12345</urn1:MerchantId>
+               <urn1:DeviceId>12345</urn1:DeviceId>
+            </urn1:Terminal>
+         </urn:VerifoneCryptogram>
       </urn:DecryptRequest>
    </soapenv:Body>
 </soapenv:Envelope>
@@ -54,7 +62,7 @@
       <ns2:DecryptResponse merchant-ref-id="12345" xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns5="urn:com:vantiv:types:encryption:echeck">
          <ns2:DecryptedCard>
             <ns4:PrimaryAccountNumber>0000999988887777</ns4:PrimaryAccountNumber>
-            <ns4:SecurityCode>997</ns4:SecurityCode>
+            <ns4:ExpirationDate>0124</ns4:ExpirationDate>
          </ns2:DecryptedCard>
       </ns2:DecryptResponse>
    </SOAP-ENV:Body>
