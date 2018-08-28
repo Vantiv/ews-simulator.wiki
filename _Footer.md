@@ -1,1 +1,1 @@
-Worldpay (c) 2018
+Worldpay © 2018
