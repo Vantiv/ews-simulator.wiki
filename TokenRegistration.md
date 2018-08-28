@@ -15,8 +15,8 @@ _The token value passed in the request will respond as follows,_
 
 | Request                              | Response                                                |
 |--------------------------------------|---------------------------------------------------------|
-| token: 9999888877771234              | RegId: 7777888899994321 (Reverse of last 4 digits appended to the reverse of the remaining digits)                               |
-| token: 123 _(Token length less than 4)_ | RegId: 123_(Same as Token)_|
+| Token: 9999888877771234              | RegId: 7777888899994321 (Reverse of last 4 digits appended to the reverse of the remaining digits)                               |
+| Token: 123 _(Token length less than 4)_ | RegId: 123 (Same as Token) |
 
 ## Sample Request
 ```
