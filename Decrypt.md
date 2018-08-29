@@ -14,9 +14,9 @@
 
 | Request        | Response                                       |
 |----------------|------------------------------------------------|
-|Type: Verifone PAN: 09876543210, ExpirationDate: 0118 | PAN: 1234567890, ExpirationDate: 0118 |
-|Type: Voltage PAN: 09876543210, SecurityCode: 0118 | PAN: 1234567890, SecurityCode: 0118 |
-|Type: Verifone/Voltage Track1: 09876543210 | Track1: 1234567890 |
+|Type: Verifone PAN: 0987654321, ExpirationDate: 0118 | PAN: 1234567890, ExpirationDate: 0118 |
+|Type: Voltage PAN: 0987654321, SecurityCode: 0118 | PAN: 1234567890, SecurityCode: 0118 |
+|Type: Verifone/Voltage Track1: 0987654321 | Track1: 1234567890 |
 
 ## Sample Request
 ```
