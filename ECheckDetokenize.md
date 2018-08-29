@@ -55,7 +55,7 @@
          <ns2:Account>
             <ns4:AccountType>CHECKING</ns4:AccountType>
             <ns4:AccountNumber>9876543210120</ns4:AccountNumber>
-            <ns4:RoutingNumber>987654</ns4:RoutingNumber>
+            <ns4:RoutingNumber>987654321</ns4:RoutingNumber>
          </ns2:Account>
       </ns2:ECheckDetokenizeResponse>
    </SOAP-ENV:Body>
