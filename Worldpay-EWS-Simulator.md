@@ -9,7 +9,7 @@ The simulator only supports EWS requests of latest API v4.3.0. It does not maint
 ## Common Features
 Below are the features that are common to all requests:
 * _**Soap header validation**_
-The soap header validation can be turned on by passing `-Dvalidate-header=true` argument while starting the simulator. This enables validation on all requests sent to the simulator.
+The soap header validation is turned on by default. This validates the soap header on all requests sent to the simulator. It can be turned off by passing `-Dvalidate-header=false` argument while starting the simulator
 * _**correlation_id**_ Same value is present in the response, if present in the request, else a random value is placed.
 * _**merchant-ref-id**_ Optional field that is responded back on the response. This field is used for simulating delay and error responses. 
 > To simulate delay based on this value, start the simulator using the argument `-Ddelay=-1` and use the last two digits to simulate [0-9]00ms delay in responses. E.g. if last two digits are 09, it will simulate 900ms delay.
