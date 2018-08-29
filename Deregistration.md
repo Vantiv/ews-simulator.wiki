@@ -28,20 +28,20 @@
 <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:urn="urn:com:vantiv:types:encryption:transactions:v1">
    <soapenv:Header>
       <wsse:Security xmlns:wsse="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd">
-         <wsse:UsernameToken wsu:Id="asdsd">
-            <wsse:Username>username</wsse:Username>
-            <wsse:Password Type="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-username-token-profile-1.0#PasswordText">passwordCheck</wsse:Password>
+         <wsse:UsernameToken wsu:Id=" ">
+            <wsse:Username>abc</wsse:Username>
+            <wsse:Password Type="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-username-token-profile-1.0#PasswordText"></wsse:Password>
          </wsse:UsernameToken>
       </wsse:Security>
    </soapenv:Header>
    <soapenv:Body>
-      <urn:OrderDeregistrationRequest merchant-ref-id="123">
+      <urn:DeregistrationRequest merchant-ref-id="63">
          <urn:Merchant>
             <urn:RollupId>1123</urn:RollupId>
          </urn:Merchant>
-         <urn:OrderLVT>325451234567891234</urn:OrderLVT>
-         <urn:Token>6543217890</urn:Token>
-      </urn:OrderDeregistrationRequest>
+         <urn:RegId>123456781</urn:RegId>
+         <urn:CardSecurityCodeRequested>true</urn:CardSecurityCodeRequested>
+      </urn:DeregistrationRequest>
    </soapenv:Body>
 </soapenv:Envelope>
 
@@ -53,9 +53,9 @@
    <SOAP-ENV:Header/>
    <SOAP-ENV:Body>
       <ns2:DeregistrationResponse xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns5="urn:com:vantiv:types:encryption:echeck">
-         <ns2:RequestId>0b82401b-af71-4f48-a297-af22b9e577ff</ns2:RequestId>
-         <ns2:Token>543219876</ns2:Token>
-         <ns2:PrimaryAccountNumber>123459876</ns2:PrimaryAccountNumber>
+         <ns2:RequestId>fb7e68fc-6580-4fce-97a5-473f1690d233</ns2:RequestId>
+         <ns2:Token>543211876</ns2:Token>
+         <ns2:PrimaryAccountNumber>123451876</ns2:PrimaryAccountNumber>
          <ns2:CardSecurityCode>876</ns2:CardSecurityCode>
          <ns2:ExpirationDate>2308</ns2:ExpirationDate>
          <ns2:WalletType>ANDROID</ns2:WalletType>
