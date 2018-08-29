@@ -36,6 +36,9 @@ The errors are returned as a SOAP Fault that is defined in the WSDL.
 ## Supported operations
 The simulator supports the following operations
 
+### Echo
+1. [Echo](https://github.com/Vantiv/ews-simulator/wiki/Echo) - To test response based on the request.
+
 ### PAN Operations
 1.	[Registration](https://github.com/Vantiv/ews-simulator/wiki/Registration) – takes a PAN or DPAN and returns a Registration ID (also known as a Low-Value Token or LVT) and a Token.  The Registration ID is a special type of token that is only valid for 24 hours. If registering a DPAN, then a cryptogram is required. Does NOT support Reverse Crypto.
 2.	[Tokenize](https://github.com/Vantiv/ews-simulator/wiki/Tokenize) – takes a Primary Account Number (PAN) and returns an encrypted Token that can be used by the merchant in place of the PAN. Supports Reverse Crypto.
