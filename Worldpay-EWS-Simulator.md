@@ -50,7 +50,7 @@ The simulator supports the following operations
 8.	[BatchDetokenize](https://github.com/Vantiv/ews-simulator/wiki/BatchDetokenize) – takes a list of tokens and returns the corresponding list of cards. Currently limited to detokenizing up to 500 tokens at a time. Supports Reverse Crypto.
 9.	[Deregistration](https://github.com/Vantiv/ews-simulator/wiki/Deregistration) – takes a Registration ID and returns the corresponding token. Also returns the corresponding PAN or DPAN and ExiprationDate. Can return the CardSercurityCode, but it must be specifically requested (CardSecurityCode is purged from the database after it is returned). If the token is related to a DPAN, then Cryptogram will also be returned. Does NOT support Reverse Crypto.
 10.	[OrderRegistration](https://github.com/Vantiv/ews-simulator/wiki/OrderRegistration) – takes a Card Security Code and returns a corresponding Low Value Token (aka OrderLVT). The OrderLVT is a special type of token that is only valid for 24 hours. Does NOT support Reverse Crypto.
-11.	[OrderDeregistration](https://github.com/Vantiv/ews-simulator/wiki/OrderDeregistration) – Takes a token and returns the corresponding PAN. Will also take an optional OrderLVT and will return the corresponding Card Security Code (aka CVV). Does NOT support Reverse Crypto.
+11.	[OrderDeregistration](https://github.com/Vantiv/ews-simulator/wiki/OrderDeregistration) – Takes a token and returns the corresponding PAN. Will also take an OrderLVT and will return the corresponding Card Security Code (aka CVV). Does NOT support Reverse Crypto.
 
 ### ECheck Operations
 1.	[ECheckTokenize](https://github.com/Vantiv/ews-simulator/wiki/ECheckTokenize) – takes in a checking or savings account and returns an encrypted token.
