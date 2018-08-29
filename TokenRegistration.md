@@ -9,8 +9,6 @@
 
 ## Example
 
-Same as [Detokenize](https://github.com/Vantiv/ews-simulator/wiki/Detokenize) for every transaction in the batch.
-
 _The token value passed in the request will respond as follows,_
 
 | Request                              | Response                                                |
