@@ -8,7 +8,7 @@
 ## Available customization(s)
 1. PAN is generated from the Token value by keeping the last four digits same and reversing the rest of the digits.
 2. If CVV2Requested is true, CVV value is derived from the last three digits of the token.
-3. If ExpirationDateRequested is true, its value is constant '2308'
+3. If ExpirationDateRequested is true, its value is constant '0823'
 
 ## Example
 
@@ -49,7 +49,7 @@
          <ns2:RequestId>63493ff4-a354-49a4-a062-717f84b942f8</ns2:RequestId>
          <ns2:PrimaryAccountNumber>1111000100038566</ns2:PrimaryAccountNumber>
          <ns2:CardSecurityCode>566</ns2:CardSecurityCode>
-         <ns2:ExpirationDate>2308</ns2:ExpirationDate>
+         <ns2:ExpirationDate>0823</ns2:ExpirationDate>
       </ns2:DetokenizeResponse>
    </SOAP-ENV:Body>
 </SOAP-ENV:Envelope>
