@@ -20,7 +20,7 @@
 
 | Request        | Response                                       |
 |----------------|------------------------------------------------|
-| Token: 468498435168468 | PAN: 23745678901234567, AccountType: Corporate Checking, Routing number: 237456789 |
+| Token: 468498435168468 | Account: 23745678901234567, AccountType: Corporate Checking, Routing number: 237456789 |
 
 ## Sample Request
 ```
