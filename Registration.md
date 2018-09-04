@@ -43,9 +43,9 @@
    <SOAP-ENV:Header/>
    <SOAP-ENV:Body>
       <ns2:RegistrationResponse merchant-ref-id="0031234" xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns5="urn:com:vantiv:types:encryption:echeck">
-         <ns2:RequestId>36dace3a-d265-4a9b-9c4b-b22c80421b2a</ns2:RequestId>
-         <ns2:Token>32456120211102</ns2:Token>
-         <ns2:RegId>12021654232011</ns2:RegId>
+         <ns2:RequestId>85899884-4479-41e9-b101-979547992fe3</ns2:RequestId>
+         <ns2:Token>12021632451102</ns2:Token>
+         <ns2:RegId>6120219999945762011</ns2:RegId>
          <ns2:TokenNewlyGenerated>false</ns2:TokenNewlyGenerated>
       </ns2:RegistrationResponse>
    </SOAP-ENV:Body>
