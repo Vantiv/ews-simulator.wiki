@@ -52,10 +52,10 @@
       <ns2:TokenInquiryResponse xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns5="urn:com:vantiv:types:encryption:echeck">
          <ns2:Token xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
          <ns2:Token>
-            <ns4:TokenValue>9999888877771111</ns4:TokenValue>
+            <ns4:TokenValue>7777889999881111</ns4:TokenValue>
          </ns2:Token>
          <ns2:Token>
-            <ns4:TokenValue>9999888877774444</ns4:TokenValue>
+            <ns4:TokenValue>7777889999884444</ns4:TokenValue>
          </ns2:Token>
       </ns2:TokenInquiryResponse>
    </SOAP-ENV:Body>
