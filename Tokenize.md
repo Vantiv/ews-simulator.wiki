@@ -10,8 +10,8 @@
 ## Example
 | Request        | Response                                       |
 |----------------|------------------------------------------------|
-| PAN: 1234567890123 | Token: 1234564390123, TokenNewlyGenerated: false |
-| PAN: 1234567890000 | Token: 1234560310000, TokenNewlyGenerated: true   |
+| PAN: 1234567890123 | Token: 1234569870123, TokenNewlyGenerated: false |
+| PAN: 1234567890000 | Token: 1234569870000, TokenNewlyGenerated: true   |
 
 ## Sample Request
 ```
