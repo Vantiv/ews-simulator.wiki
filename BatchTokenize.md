@@ -14,7 +14,7 @@ Each card in the batch will have different error responses based on the last thr
 
 | Request           | Response                                         |
 |-------------------|--------------------------------------------------|
-| PAN: 1234567890123| Token: 9876543210123, TokenNewlyGenerated: false |
+| PAN: 1234567890123| Token: 1234569870123, TokenNewlyGenerated: false |
 | PAN: 123456000    | Token: 543216000, TokenNewlyGenerated: true      |
 | PAN: 1234567890004| Error: Invalid Request (ID:4)                    |
 
