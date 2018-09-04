@@ -35,16 +35,15 @@
       </wsse:Security>
    </soapenv:Header>
    <soapenv:Body>
-      <urn:DeregistrationRequest merchant-ref-id="63">
+      <urn:DeregistrationRequest merchant-ref-id="101">
          <urn:Merchant>
-            <urn:RollupId>1123</urn:RollupId>
+            <urn:RollupId>123</urn:RollupId>
          </urn:Merchant>
-         <urn:RegId>123456781</urn:RegId>
+         <urn:RegId>1234567890123456789</urn:RegId>
          <urn:CardSecurityCodeRequested>true</urn:CardSecurityCodeRequested>
       </urn:DeregistrationRequest>
    </soapenv:Body>
 </soapenv:Envelope>
-
 ```
 
 ## Sample Response
@@ -53,13 +52,13 @@
    <SOAP-ENV:Header/>
    <SOAP-ENV:Body>
       <ns2:DeregistrationResponse xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns5="urn:com:vantiv:types:encryption:echeck">
-         <ns2:RequestId>fb7e68fc-6580-4fce-97a5-473f1690d233</ns2:RequestId>
-         <ns2:Token>543211876</ns2:Token>
-         <ns2:PrimaryAccountNumber>123451876</ns2:PrimaryAccountNumber>
+         <ns2:RequestId>e3f8c8f8-800d-4537-9b90-580d1148b32b</ns2:RequestId>
+         <ns2:Token>6543214567890129876</ns2:Token>
+         <ns2:PrimaryAccountNumber>6543212109876549876</ns2:PrimaryAccountNumber>
          <ns2:CardSecurityCode>876</ns2:CardSecurityCode>
          <ns2:ExpirationDate>0823</ns2:ExpirationDate>
          <ns2:WalletType>ANDROID</ns2:WalletType>
-         <ns2:ElectronicCommerceIndicator>01</ns2:ElectronicCommerceIndicator>
+         <ns2:ElectronicCommerceIndicator>07</ns2:ElectronicCommerceIndicator>
          <ns2:Cryptogram>2wABBJQ1AgAAAAAgJDUCAAAAAAA=</ns2:Cryptogram>
       </ns2:DeregistrationResponse>
    </SOAP-ENV:Body>
