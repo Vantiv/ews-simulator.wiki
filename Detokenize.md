@@ -46,7 +46,7 @@
    <SOAP-ENV:Header/>
    <SOAP-ENV:Body>
       <ns2:DetokenizeResponse xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns5="urn:com:vantiv:types:encryption:echeck">
-         <ns2:RequestId>3f0ec2a7-1d83-4341-8d76-e8a53d9c8258</ns2:RequestId>
+         <ns2:RequestId>a9157882-d5b4-4800-8d8a-df42ae842b3f</ns2:RequestId>
          <ns2:PrimaryAccountNumber>300010581111006612</ns2:PrimaryAccountNumber>
          <ns2:CardSecurityCode>612</ns2:CardSecurityCode>
          <ns2:ExpirationDate>0823</ns2:ExpirationDate>
