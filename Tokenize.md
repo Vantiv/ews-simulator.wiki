@@ -39,14 +39,14 @@
 
 ## Sample Response
 ```
-<soapenv:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/">
-   <soapenv:Header/>
-   <soapenv:Body>
-      <ns5:TokenizeResponse merchant-ref-id="101" xmlns:ns8="urn:com:vantiv:types:encryption:echeck" xmlns:ns7="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns6="urn:com:vantiv:types:encryption:common" xmlns:ns5="urn:com:vantiv:types:encryption:transactions:v1">
-         <ns5:RequestId>79f6738c-23ef-4c68-992b-a8a43c2acac5</ns5:RequestId>
-         <ns5:Token>1234560310000</ns5:Token>
-         <ns5:TokenNewlyGenerated>true</ns5:TokenNewlyGenerated>
-      </ns5:TokenizeResponse>
-   </soapenv:Body>
-</soapenv:Envelope>
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
+   <SOAP-ENV:Header/>
+   <SOAP-ENV:Body>
+      <ns2:TokenizeResponse merchant-ref-id="101" xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns5="urn:com:vantiv:types:encryption:echeck">
+         <ns2:RequestId>1bf991cc-6383-49df-919e-3246759105d3</ns2:RequestId>
+         <ns2:Token>1234569870000</ns2:Token>
+         <ns2:TokenNewlyGenerated>true</ns2:TokenNewlyGenerated>
+      </ns2:TokenizeResponse>
+   </SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
 ```
