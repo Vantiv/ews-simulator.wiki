@@ -33,9 +33,9 @@ _The token value passed in the request will respond as follows,_
       </wsse:Security>
    </soapenv:Header>
    <soapenv:Body>
-      <urn:BatchDetokenizeRequest merchant-ref-id="123">
+      <urn:BatchDetokenizeRequest merchant-ref-id="101">
          <urn:Merchant>
-            <urn:RollupId>101</urn:RollupId>
+            <urn:RollupId>123</urn:RollupId>
          </urn:Merchant>
          <urn:Token>
             <urn2:TokenValue>5612347012389</urn2:TokenValue>
@@ -54,7 +54,7 @@ _The token value passed in the request will respond as follows,_
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
    <SOAP-ENV:Header/>
    <SOAP-ENV:Body>
-      <ns2:BatchDetokenizeResponse merchant-ref-id="123" xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns5="urn:com:vantiv:types:encryption:echeck">
+      <ns2:BatchDetokenizeResponse merchant-ref-id="101" xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns5="urn:com:vantiv:types:encryption:echeck">
          <ns2:Card>
             <ns4:PrimaryAccountNumber>5612341072389</ns4:PrimaryAccountNumber>
          </ns2:Card>
@@ -78,7 +78,7 @@ _The token value passed in the request will respond as follows,_
       </wsse:Security>
    </soapenv:Header>
    <soapenv:Body>
-      <urn:BatchDetokenizeRequest merchant-ref-id="123">
+      <urn:BatchDetokenizeRequest merchant-ref-id="101">
          <urn:Merchant>
             <urn:RollupId>123</urn:RollupId>
          </urn:Merchant>
@@ -102,7 +102,7 @@ _The token value passed in the request will respond as follows,_
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
    <SOAP-ENV:Header/>
    <SOAP-ENV:Body>
-      <ns2:BatchDetokenizeResponse merchant-ref-id="123" xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns5="urn:com:vantiv:types:encryption:echeck">
+      <ns2:BatchDetokenizeResponse merchant-ref-id="101" xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns5="urn:com:vantiv:types:encryption:echeck">
          <ns2:Card>
             <ns4:PrimaryAccountNumber>1234569870321</ns4:PrimaryAccountNumber>
          </ns2:Card>
