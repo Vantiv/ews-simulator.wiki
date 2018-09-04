@@ -27,14 +27,14 @@ Based on the number of cards in the batch, tokens will be generated in the _Batc
 <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:urn="urn:com:vantiv:types:encryption:transactions:v1" xmlns:urn1="urn:com:vantiv:types:encryption:common" xmlns:urn2="urn:com:vantiv:types:encryption:cards:v1">
    <soapenv:Header>
       <wsse:Security xmlns:wsse="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd">
-         <wsse:UsernameToken>
+         <wsse:UsernameToken wsu:Id="asdsd">
             <wsse:Username>userCheck</wsse:Username>
             <wsse:Password>passwordCheck</wsse:Password>
          </wsse:UsernameToken>
       </wsse:Security>
    </soapenv:Header>
    <soapenv:Body>
-      <urn:BatchTokenizeRequest merchant-ref-id="334">
+      <urn:BatchTokenizeRequest merchant-ref-id="101">
          <urn:Merchant>
             <urn:RollupId>123</urn:RollupId>
          </urn:Merchant>
@@ -42,13 +42,10 @@ Based on the number of cards in the batch, tokens will be generated in the _Batc
             <urn2:PrimaryAccountNumber>1234567890123</urn2:PrimaryAccountNumber>
          </urn:Card>
          <urn:Card>
-            <urn2:PrimaryAccountNumber>1234567890223</urn2:PrimaryAccountNumber>
+            <urn2:PrimaryAccountNumber>7012312345698</urn2:PrimaryAccountNumber>
          </urn:Card>
          <urn:Card>
-            <urn2:PrimaryAccountNumber>1234567890123</urn2:PrimaryAccountNumber>
-         </urn:Card>
-         <urn:Card>
-            <urn2:PrimaryAccountNumber>1234567890223</urn2:PrimaryAccountNumber>
+            <urn2:PrimaryAccountNumber>1234567012398</urn2:PrimaryAccountNumber>
          </urn:Card>
       </urn:BatchTokenizeRequest>
    </soapenv:Body>
@@ -60,21 +57,17 @@ Based on the number of cards in the batch, tokens will be generated in the _Batc
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
    <SOAP-ENV:Header/>
    <SOAP-ENV:Body>
-      <ns2:BatchTokenizeResponse merchant-ref-id="334" xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns5="urn:com:vantiv:types:encryption:echeck">
+      <ns2:BatchTokenizeResponse merchant-ref-id="101" xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns5="urn:com:vantiv:types:encryption:echeck">
          <ns2:Token>
             <ns4:TokenValue>1234569870123</ns4:TokenValue>
             <ns4:TokenNewlyGenerated>false</ns4:TokenNewlyGenerated>
          </ns2:Token>
          <ns2:Token>
-            <ns4:TokenValue>1234569870223</ns4:TokenValue>
+            <ns4:TokenValue>7012314325698</ns4:TokenValue>
             <ns4:TokenNewlyGenerated>false</ns4:TokenNewlyGenerated>
          </ns2:Token>
          <ns2:Token>
-            <ns4:TokenValue>1234569870123</ns4:TokenValue>
-            <ns4:TokenNewlyGenerated>false</ns4:TokenNewlyGenerated>
-         </ns2:Token>
-         <ns2:Token>
-            <ns4:TokenValue>1234569870223</ns4:TokenValue>
+            <ns4:TokenValue>1234561072398</ns4:TokenValue>
             <ns4:TokenNewlyGenerated>false</ns4:TokenNewlyGenerated>
          </ns2:Token>
       </ns2:BatchTokenizeResponse>
@@ -96,20 +89,20 @@ Though the second token that we send in the request simulates an error response,
       </wsse:Security>
    </soapenv:Header>
    <soapenv:Body>
-      <urn:BatchDetokenizeRequest merchant-ref-id="123">
+      <urn:BatchTokenizeRequest merchant-ref-id="101">
          <urn:Merchant>
             <urn:RollupId>123</urn:RollupId>
          </urn:Merchant>
-         <urn:Token>
-            <urn2:TokenValue>1234567890321</urn2:TokenValue>
-         </urn:Token>
-         <urn:Token>
-            <urn2:TokenValue>1234567890004</urn2:TokenValue>
-         </urn:Token>
-         <urn:Token>
-            <urn2:TokenValue>1234567890123</urn2:TokenValue>
-         </urn:Token>
-      </urn:BatchDetokenizeRequest>
+         <urn:Card>
+            <urn2:PrimaryAccountNumber>1234567890123</urn2:PrimaryAccountNumber>
+         </urn:Card>
+         <urn:Card>
+            <urn2:PrimaryAccountNumber>7012312345004</urn2:PrimaryAccountNumber>
+         </urn:Card>
+         <urn:Card>
+            <urn2:PrimaryAccountNumber>1234567012398</urn2:PrimaryAccountNumber>
+         </urn:Card>
+      </urn:BatchTokenizeRequest>
    </soapenv:Body>
 </soapenv:Envelope>
 ```
@@ -119,21 +112,23 @@ Though the second token that we send in the request simulates an error response,
 <SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/">
    <SOAP-ENV:Header/>
    <SOAP-ENV:Body>
-      <ns2:BatchDetokenizeResponse merchant-ref-id="123" xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns5="urn:com:vantiv:types:encryption:echeck">
-         <ns2:Card>
-            <ns4:PrimaryAccountNumber>1234569870321</ns4:PrimaryAccountNumber>
-         </ns2:Card>
-         <ns2:Card>
+      <ns2:BatchTokenizeResponse merchant-ref-id="101" xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns5="urn:com:vantiv:types:encryption:echeck">
+         <ns2:Token>
+            <ns4:TokenValue>1234569870123</ns4:TokenValue>
+            <ns4:TokenNewlyGenerated>false</ns4:TokenNewlyGenerated>
+         </ns2:Token>
+         <ns2:Token>
             <ns3:Error>
                <ns3:message>Invalid request (syntax error).</ns3:message>
                <ns3:code>INVALID_REQUEST</ns3:code>
                <ns3:id>4</ns3:id>
             </ns3:Error>
-         </ns2:Card>
-         <ns2:Card>
-            <ns4:PrimaryAccountNumber>1234569870123</ns4:PrimaryAccountNumber>
-         </ns2:Card>
-      </ns2:BatchDetokenizeResponse>
+         </ns2:Token>
+         <ns2:Token>
+            <ns4:TokenValue>1234561072398</ns4:TokenValue>
+            <ns4:TokenNewlyGenerated>false</ns4:TokenNewlyGenerated>
+         </ns2:Token>
+      </ns2:BatchTokenizeResponse>
    </SOAP-ENV:Body>
 </SOAP-ENV:Envelope>
 ```
