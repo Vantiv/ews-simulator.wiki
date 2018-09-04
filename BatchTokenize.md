@@ -18,8 +18,6 @@ Each card in the batch will have different error responses based on the last thr
 | PAN: 123456000    | Token: 543216000, TokenNewlyGenerated: true      |
 | PAN: 1234567890004| Error: Invalid Request (ID:4)                    |
 
-_Tokens will not be generated for cards after encountering error. Instead an error token is provided and the processing moves on to the next card._
-
 ## Sample Requests and Responses
 
 ### Request without card error
@@ -85,7 +83,7 @@ Based on the number of cards in the batch, tokens will be generated in the _Batc
 ```
 
 ### Request with card error
-Though there are three cards in the following request, it will respond with three tokens, the second one of which being the error token.
+Though the second token that we send in the request simulates an error response, the simulator will proceed to process the rest of the cards normally and respond back.
 
 ```
 <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:urn="urn:com:vantiv:types:encryption:transactions:v1" xmlns:urn1="urn:com:vantiv:types:encryption:common" xmlns:urn2="urn:com:vantiv:types:encryption:cards:v1">
