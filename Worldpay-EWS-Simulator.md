@@ -12,9 +12,9 @@ Below are the features that are common to all requests:
 The soap header validation is turned on by default. This validates the soap header on all requests sent to the simulator. It can be turned off by passing `-Dvalidate-header=false` argument while starting the simulator
 * _**correlation_id**_ Same value is present in the response, if present in the request, else a random value is placed.
 * _**merchant-ref-id**_ Optional field that is responded back on the response. This field is used for simulating delay and error responses. 
-> To simulate delay based on this value, start the simulator using the argument `-Ddelay=-1` and use the last two digits to simulate [0-9]00ms delay in responses. E.g. if last two digits are 09, it will simulate 900ms delay.
+> To simulate delay based on this value, start the simulator using the argument `-Ddelay=-1` and use the first three digits to simulate [0-9]000ms delay in responses. E.g. if first three digits are 009, it will simulate 900ms delay.
 
-> To simulate the error response, consider the below mapping of last three digits of the merchant-ref-id to the error response.
+> To simulate the error response, consider the below mapping of last three but one digits of the merchant-ref-id to the error response.
 
 ## Error Codes
 The errors are returned as a SOAP Fault that is defined in the WSDL.  
@@ -32,6 +32,7 @@ The errors are returned as a SOAP Fault that is defined in the WSDL.
 | 009 | TOKEN_ALREADY_EXISTS  |  The Token already exists in the token vault |  
 | 010 | PAN_ALREADY_EXISTS  |  The PAN already exists in the token vault |
 
+E.g. merchant-ref-id = 1230015 so it will result in SERVICE_NOT_IMPLEMENTED as the last three but one digit are 001.
 
 ## Supported operations
 The simulator supports the following operations
