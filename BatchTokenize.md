@@ -15,8 +15,8 @@ Each card in the batch will have different error responses based on the last thr
 | Request           | Response                                         |
 |-------------------|--------------------------------------------------|
 | PAN: 1234567890123| Token: 1234569870123, TokenNewlyGenerated: false |
-| PAN: 123456000    | Token: 543216000, TokenNewlyGenerated: true      |
-| PAN: 1234567890004| Error: Invalid Request (ID:4)                    |
+| PAN: 1234567890003| Token: 1234569870003, TokenNewlyGenerated: true  |
+| PAN: 1234567890046| Error: Invalid Request (ID:4)                    |
 
 ## Sample Requests and Responses
 
@@ -97,7 +97,7 @@ Though the second token that we send in the request simulates an error response,
             <urn2:PrimaryAccountNumber>1234567890123</urn2:PrimaryAccountNumber>
          </urn:Card>
          <urn:Card>
-            <urn2:PrimaryAccountNumber>7012312345004</urn2:PrimaryAccountNumber>
+            <urn2:PrimaryAccountNumber>7012312340045</urn2:PrimaryAccountNumber>
          </urn:Card>
          <urn:Card>
             <urn2:PrimaryAccountNumber>1234567012398</urn2:PrimaryAccountNumber>
