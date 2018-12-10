@@ -17,7 +17,7 @@ _The token value passed in the request will respond as follows,_
 |--------------------------------------|---------------------------------------------------------|
 | token: 1234 _(Invalid Token)_        | PAN: 3000100011118566                                   |
 | token: 1234567890123 _(Valid Token)_ | PAN: 1234569870123 _(All digits except first 6 and last 4 reversed)_|
-| token: 1234567890004 _(Error Token)_ | Error: Invalid Request (ID:4)                           |
+| token: 1234567890040 _(Error Token)_ | Error: Invalid Request (ID:4)                           |
 
 ## Sample Request
 
@@ -86,7 +86,7 @@ _The token value passed in the request will respond as follows,_
             <urn2:TokenValue>1234567890321</urn2:TokenValue>
          </urn:Token>
          <urn:Token>
-            <urn2:TokenValue>1234567890004</urn2:TokenValue>
+            <urn2:TokenValue>1234567890040</urn2:TokenValue>
          </urn:Token>
          <urn:Token>
             <urn2:TokenValue>1234567890123</urn2:TokenValue>
