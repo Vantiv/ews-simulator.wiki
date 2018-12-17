@@ -22,7 +22,7 @@
 
 | Request                                                         | Response                                       |
 |-----------------------------------------------------------------|------------------------------------------------|
-| RegId: 1234567890123, RollupId: 123, CardSecurityCodeRequested: true| PAN: 6543217893210 ,Token: 6543219873210, CardSecurityCode: 210, ExpirationDate: 0823, WalletType: APPLE, ECI: 07 |
+| RegId: 1234567890123, RollupId: 123, CardSecurityCodeRequested: true| PAN: 6543219999992103210 ,Token: 6543219873210, CardSecurityCode: 210, ExpirationDate: 0823, WalletType: APPLE, ECI: 07 |
 
 ## Sample Request
 ```
