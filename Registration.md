@@ -8,6 +8,8 @@
 999999999 and if the result is less then 9 digits it adds 0 at the beginning.
 2. Token is generated from the PAN by keeping the first six digits and last four digits same and reversing the rest of the digits.
 3. If PAN last three but one digits are 000, TokenNewlyGenerated is true, else false.
+4. Error codes are derived from the last three but one digits of the PAN.
+5. Delay is derived from the first three digits of the PAN.
 
 ## Example
 
