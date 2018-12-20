@@ -11,26 +11,27 @@ Below are the features that are common to all requests:
 * _**Soap header validation**_
 The soap header validation is turned on by default. This validates the soap header on all requests sent to the simulator. It can be turned off by passing `-Dvalidate-header=false` argument while starting the simulator
 * _**correlation_id**_ Same value is present in the response, if present in the request, else a random value is placed.
-* _**merchant-ref-id**_ Optional field that is responded back on the response. This field is used for simulating delay and error responses. 
-> To simulate delay based on this value, start the simulator using the argument `-Ddelay=-1` and use the last two digits to simulate [0-9]00ms delay in responses. E.g. if last two digits are 09, it will simulate 900ms delay.
+* _**merchant-ref-id**_ Optional field that is responded back on the response. 
 
-> To simulate the error response, consider the below mapping of last three digits of the merchant-ref-id to the error response.
+Error codes and delay will be derived from PAN, token, regId, SecurityCode, or account number as available in the request.
+> To simulate delay based on this value, start the simulator using the argument `-Ddelay=-1` and use the last two digits  of the selected request parameter to simulate [0-9]00ms delay in responses. E.g. if last two digits of the selected request parameter are 09, it will simulate 900ms delay. 
 
 ## Error Codes
-The errors are returned as a SOAP Fault that is defined in the WSDL.  
+The errors are returned as a SOAP Fault that is defined in the WSDL. 
+> To simulate the error response, consider the below mapping of three digit codes to the error response.
 
-| Last three of merchant-ref-id | Error | Description |
+| Error Code | Error | Description |
 |----------------|------------------------------------------------|--|
-| 001 | SERVICE_NOT_IMPLEMENTED | UNDER CONSTRUCTION: The service you requested is not implemented. | 
-| 002 | UNKNOWN_ERROR  |  an unspecified error occurred. | 
-| 003 | INTERNAL_ERROR  |  Internal error. | 
-| 004 | INVALID_REQUEST  |  Invalid request (syntax error). | 
-| 005 | DETOKENIZATION_PAN_INVALID  |  The De-tokenized PAN is invalid (legacy). | 
-| 006 | DECRYPTION_TOKEN_FAILED  |  Decryption or De-tokenization failed. | 
-| 007 | TOKEN_OR_REG_ID_GENERATION_FAILED  |  Token or registration ID generation failed. | 
-| 008 | SERVICE_TIMED_OUT  |  A back-end service/server timed out unexpectedly. EWS currently waits up to 2 seconds until timing out a back-end service/server. | 
-| 009 | TOKEN_ALREADY_EXISTS  |  The Token already exists in the token vault |  
-| 010 | PAN_ALREADY_EXISTS  |  The PAN already exists in the token vault |
+| 101 | SERVICE_NOT_IMPLEMENTED | UNDER CONSTRUCTION: The service you requested is not implemented. | 
+| 102 | UNKNOWN_ERROR  |  an unspecified error occurred. | 
+| 103 | INTERNAL_ERROR  |  Internal error. | 
+| 104 | INVALID_REQUEST  |  Invalid request (syntax error). | 
+| 105 | DETOKENIZATION_PAN_INVALID  |  The De-tokenized PAN is invalid (legacy). | 
+| 106 | DECRYPTION_TOKEN_FAILED  |  Decryption or De-tokenization failed. | 
+| 107 | TOKEN_OR_REG_ID_GENERATION_FAILED  |  Token or registration ID generation failed. | 
+| 108 | SERVICE_TIMED_OUT  |  A back-end service/server timed out unexpectedly. EWS currently waits up to 2 seconds until timing out a back-end service/server. | 
+| 109 | TOKEN_ALREADY_EXISTS  |  The Token already exists in the token vault |  
+| 110 | PAN_ALREADY_EXISTS  |  The PAN already exists in the token vault |
 
 
 ## Supported operations
