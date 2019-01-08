@@ -4,14 +4,14 @@
 2. CardSecurityCode
 
 ## Available customization(s)
-1. OrderLVT is a random value starting with 3
+1. OrderLVT is an 18 digit value starting with 3 followed the CVV repeated for 17 characters with excess digits cropped off the end or 17 zeroes for an empty CVV.
 
 ## Example
  Any valid request will respond with an OrderLVT that starts with the digit 3.
 
 | Response                     |
 |------------------------------|
-| _OrderLVT_: 312345678901234567 |
+| _OrderLVT_: 312312312312312312 |
 
 ## Sample Request
 ```
@@ -30,7 +30,7 @@
          <urn:Merchant>
             <urn:RollupId>101</urn:RollupId>
          </urn:Merchant>
-         <urn:CardSecurityCode>101</urn:CardSecurityCode>
+         <urn:CardSecurityCode>123</urn:CardSecurityCode>
       </urn:OrderRegistrationRequest>
    </soapenv:Body>
 </soapenv:Envelope>
@@ -43,7 +43,7 @@
    <SOAP-ENV:Body>
       <ns2:OrderRegistrationResponse merchant-ref-id="" xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns5="urn:com:vantiv:types:encryption:echeck">
          <ns2:RequestId>a83cd129-d340-4249-89c6-e771c0e62424</ns2:RequestId>
-         <ns2:OrderLVT>304478184590161001</ns2:OrderLVT>
+         <ns2:OrderLVT>312312312312312312</ns2:OrderLVT>
       </ns2:OrderRegistrationResponse>
    </SOAP-ENV:Body>
 </SOAP-ENV:Envelope>
