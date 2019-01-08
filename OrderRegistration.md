@@ -9,9 +9,10 @@
 ## Example
  Any valid request will respond with an OrderLVT that starts with the digit 3.
 
-| Response                     |
-|------------------------------|
-| _OrderLVT_: 312312312312312312 |
+| Request        | Response                                       |
+|----------------|------------------------------------------------|
+| CardSecurityCode: 123 | OrderLVT: 312312312312312312 |
+
 
 ## Sample Request
 ```
