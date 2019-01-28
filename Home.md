@@ -15,6 +15,7 @@ The soap header validation is turned on by default. This validates the soap head
 
 Error codes and delay will be derived from PAN, token, regId, SecurityCode, or account number as available in the request.
 > To simulate delay based on this value, start the simulator using the argument `-Ddelay=-1` and use the first three digits  of the selected request parameter to simulate [0-9]00ms delay in responses. E.g. if first three digits of the selected request parameter are 009, it will simulate 900ms delay. 
+> To simulate an error based on this value, provide a PAN, token, or regId with the last three but one digits of your value equal to your desired error code, so long as it has a length greater than three.
 
 ## Error Codes
 The errors are returned as a SOAP Fault that is defined in the WSDL. 
