@@ -5,7 +5,7 @@
 3. RollupId
 
 ## Available customization(s)
-1. If OrderLVT starts with 3 and has the third digit among [6,7,8,9], then an error response will be generated. In other cases, response will have a CVV as the last three digits of the token value.
+1. If OrderLVT starts with 3 and has the third digit among [6,7,8,9], then an error response will be generated. In other cases, response will have a CVV as the last three but one digits of the token value.
 
 | Third digit of OrderLVT that starts with 3 | Error Response |
 |-----------------------------------|----------------|
