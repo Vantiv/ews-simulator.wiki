@@ -7,7 +7,7 @@
 
 ## Available customization(s)
 1. PAN is generated from the Token value by keeping the first six digits and last four digits same and reversing the rest of the digits.
-2. If CVV2Requested is true, CVV value is derived from the last three but one digits of the token, unless that value would be 090, in which case no CVV is returned.
+2. If CVV2Requested is true, CVV value is derived from the last three but one digits of the token, unless that value would be 090, in which case no CVV is returned. If the token is less than four digits, the CVV is 566.
 3. If ExpirationDateRequested is true, its value is constant '5001'
 
 ## Example
