@@ -19,7 +19,7 @@
 
 | Request        | Response                                       |
 |----------------|------------------------------------------------|
-| RollupId: 123, OrderLVT: 312345678912345678, Token: 6543212467890 | PAN: 6543216427890, CVV: 890 |
+| RollupId: 123, OrderLVT: 312345678912345678, Token: 6543212467890 | PAN: 6543216427890, CVV: 789 |
 | RollupId: 123, OrderLVT: 326451234567891234, Token: 6543212467890 | PAN: 6543216427890, GENERIC CHECKOUT_ID ERROR, ID: 9999 |
 
 ## Sample Request
@@ -53,7 +53,7 @@
    <SOAP-ENV:Body>
       <ns2:OrderDeregistrationResponse xmlns:ns2="urn:com:vantiv:types:encryption:transactions:v1" xmlns:ns3="urn:com:vantiv:types:encryption:common" xmlns:ns4="urn:com:vantiv:types:encryption:cards:v1" xmlns:ns5="urn:com:vantiv:types:encryption:echeck">
          <ns2:RequestId>96d1bf4f-3b20-440a-b324-05f8b6b6eba6</ns2:RequestId>
-         <ns2:CardSecurityCode>890</ns2:CardSecurityCode>
+         <ns2:CardSecurityCode>789</ns2:CardSecurityCode>
          <ns2:PrimaryAccountNumber>3000100011118566</ns2:PrimaryAccountNumber>
       </ns2:OrderDeregistrationResponse>
    </SOAP-ENV:Body>
